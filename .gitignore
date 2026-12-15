@@ -1,0 +1,5 @@
+﻿assets/images/*
+!assets/images/.gitkeep
+~$*
+.vscode/
+.idea/
