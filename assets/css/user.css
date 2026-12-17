@@ -42,7 +42,6 @@ label{display:block;font-size:13px;color:var(--muted);margin-bottom:4px}
 .alt{text-align:center;color:var(--muted);margin:16px 0 0}
 @media(max-width:760px){.auth{grid-template-columns:1fr}.auth-side{padding:22px}.auth-form{padding:24px 20px}.auth-form .two{grid-template-columns:1fr}.top,.page{padding-left:16px;padding-right:16px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
-
 /* Cửa hàng */
 .page{max-width:1280px}
 .hero{min-height:330px;display:grid;grid-template-columns:1.05fr .95fr;overflow:hidden;border-radius:12px;background:#102e36;color:#fff}

@@ -234,5 +234,4 @@ require __DIR__ . '/includes/header.php';
       <?php endif; ?>
     </nav>
   <?php endif; ?>
-</section>
 <?php require __DIR__ . '/includes/footer.php'; ?>
